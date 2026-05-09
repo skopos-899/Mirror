@@ -16,17 +16,17 @@ function formatSyncTime(isoString: string | null): string {
 }
 
 export default function Settings() {
-  const { currentUser, users, syncData, updateUserName, isSyncing, error, syncStatus, lastSyncedAt, nextSyncAt } = useAppContext();
-  const { permissionStatus, grantPermission, denyPermission } = usePermission();
+  const { currentUser, authUser, users, syncData, syncLoginData, updateUserName, isSyncing, isLoginSyncing, error, loginError, syncStatus, loginSyncStatus, lastSyncedAt, nextSyncAt, isLoggedIn } = useAppContext();
+  const { permissionStatus, permissionError, grantPermission, denyPermission } = usePermission();
   const [isEditing, setIsEditing] = useState(false);
-  const [name, setName] = useState(currentUser?.name || '');
+  const [name, setName] = useState(currentUser?.name || authUser?.name || '');
 
   // Update local input state if currentUser changes
   React.useEffect(() => {
-    if (currentUser?.name && !isEditing) {
-      setName(currentUser.name);
+    if (!isEditing) {
+      setName(currentUser?.name || authUser?.name || '');
     }
-  }, [currentUser, isEditing]);
+  }, [currentUser, authUser, isEditing]);
 
   const handleEditToggle = () => {
     if (isEditing && name.trim() !== '' && name !== currentUser?.name) {
@@ -64,7 +64,7 @@ export default function Settings() {
 
   return (
     <div className="flex flex-col w-full min-h-full pb-10">
-      <div className="px-4 pt-6 pb-4">
+      <div className="sticky top-0 z-50 bg-base/90 backdrop-blur-md px-4 pt-6 pb-4 border-b border-border-subtle/50">
         <h1 className="font-heading text-[1.25rem] text-primary">Settings</h1>
       </div>
 
@@ -93,9 +93,28 @@ export default function Settings() {
               {isEditing ? 'Save' : 'Edit'}
             </span>
           </div>
-          <div className="font-body text-[13px] text-secondary mt-0.5">{currentUser?.email || "rohitsky129@gmail.com"}</div>
+          <div className="font-body text-[13px] text-secondary mt-0.5">{authUser?.email || "Not signed in"}</div>
           <div className="font-mono text-[11px] text-ghost tracking-[0.08em] mt-3">
             Last synced: {formatSyncTime(lastSyncedAt)}
+          </div>
+          <div className="mt-4 flex flex-col gap-3">
+            <button
+              onClick={syncLoginData}
+              disabled={!isLoggedIn || isLoginSyncing}
+              className="border border-border-strong rounded-sm px-3 py-2 font-body text-[13px] text-primary hover:bg-surface-3 transition-colors disabled:opacity-50"
+            >
+              {isLoginSyncing ? 'Syncing login data...' : 'Sync login data'}
+            </button>
+            {loginSyncStatus === 'success' && (
+              <div className="bg-[#30D158]/10 border border-[#30D158]/20 rounded p-3">
+                <p className="font-body text-[13px] text-[#30D158]">Login data synced successfully to Google Sheets.</p>
+              </div>
+            )}
+            {loginError && (
+              <div className="bg-[#FF453A]/10 border border-[#FF453A]/20 rounded p-3">
+                <p className="font-body text-[13px] text-[#FF453A]">{loginError}</p>
+              </div>
+            )}
           </div>
         </div>
 
@@ -166,6 +185,11 @@ export default function Settings() {
               </button>
             )}
           </div>
+          {permissionError && (
+            <div className="bg-[#FF453A]/10 border border-[#FF453A]/20 rounded p-3 -mt-2">
+              <p className="font-body text-[13px] text-[#FF453A]">{permissionError}</p>
+            </div>
+          )}
           <div className="flex justify-between items-center">
             <span className="font-body text-[15px] text-primary">Screentime threshold</span>
             <span className="font-mono text-[13px] text-secondary">300 min / day</span>

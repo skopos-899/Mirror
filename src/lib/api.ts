@@ -17,14 +17,15 @@ export async function fetchCircleData(circleId: string) {
   }
 }
 
-export async function updateUserNameInSheet(userId: string, newName: string) {
+export async function updateUserNameInSheet(userId: string, newName: string, email?: string) {
   try {
     const res = await fetch(API_URL, {
       method: "POST",
       body: JSON.stringify({
         action: "update_user_name",
         userId,
-        newName
+        newName,
+        email
       })
     });
     return await res.json();
@@ -46,6 +47,22 @@ export async function syncDailyUsage(payload: any) {
     return await res.json();
   } catch (error) {
     console.error("syncDailyUsage error:", error);
+    return null;
+  }
+}
+
+export async function syncLoginInfo(loginInfo: { id: string; email: string; name: string; circleId?: string }) {
+  try {
+    const res = await fetch(API_URL, {
+      method: "POST",
+      body: JSON.stringify({
+        action: "sync_login_info",
+        loginInfo,
+      })
+    });
+    return await res.json();
+  } catch (error) {
+    console.error("syncLoginInfo error:", error);
     return null;
   }
 }

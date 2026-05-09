@@ -40,8 +40,8 @@ export default function Dashboard({ setActiveTab }: { setActiveTab: (tab: string
 
   return (
     <div className="flex flex-col w-full min-h-full">
-      {/* Section 1 - Date + Greeting */}
-      <div className="flex justify-between items-center px-4 pt-6 pb-2">
+      {/* Section 1 - Date + Greeting - STICKY HEADER */}
+      <div className="sticky top-0 z-50 bg-base/90 backdrop-blur-md flex justify-between items-center px-4 pt-6 pb-4 border-b border-border-subtle/50">
         <span className="font-mono text-[11px] text-ghost tracking-[0.08em] uppercase">{dateStr}</span>
         <div 
           className="w-8 h-8 rounded-full bg-surface-2 flex items-center justify-center cursor-pointer hover:bg-surface-3 transition-colors"
@@ -79,6 +79,7 @@ export default function Dashboard({ setActiveTab }: { setActiveTab: (tab: string
         <FilterChips 
           active={filter} 
           setActive={setFilter} 
+          customRange={customRange}
           onCustomRangeSelect={(start, end) => {
             setCustomRange({ start, end });
             setFilter('Custom');

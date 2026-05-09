@@ -6,7 +6,9 @@ import Settings from './screens/Settings';
 import Trends from './screens/Trends';
 import Onboarding from './screens/Onboarding';
 import PermissionRecovery from './screens/PermissionRecovery';
+import Login from './screens/Login';
 import { usePermission } from './hooks/usePermission';
+import { useAppContext } from './AppContext';
 
 function Splash({ onComplete }: { onComplete: () => void }) {
   useEffect(() => {
@@ -32,47 +34,35 @@ export default function App() {
   const [showSplash, setShowSplash] = useState(true);
   const [showOnboarding, setShowOnboarding] = useState(false);
   const [showRecovery, setShowRecovery] = useState(false);
+  const [showLogin, setShowLogin] = useState(false);
   const [activeTab, setActiveTab] = useState('dashboard');
 
-  const { permissionStatus, grantPermission, denyPermission, resetPermission } = usePermission();
+  const { permissionStatus, grantPermission, denyPermission, skipPermission, resetPermission } = usePermission();
+  const { isLoggedIn } = useAppContext();
 
   useEffect(() => {
     if (!showSplash) {
       // Determine what to show after splash
       if (permissionStatus === 'granted') {
-        // Already has permission — check if onboarding was also done
         const hasOnboarded = localStorage.getItem('hasOnboarded');
         if (!hasOnboarded) {
-          // Grant permission before completing onboarding means we skip to dashboard
           localStorage.setItem('hasOnboarded', 'true');
         }
         setShowOnboarding(false);
         setShowRecovery(false);
+        setShowLogin(!isLoggedIn);
       } else if (permissionStatus === 'denied') {
         setShowRecovery(true);
         setShowOnboarding(false);
+        setShowLogin(false);
       } else {
-        // unknown — show onboarding flow (which ends with permission step)
+        setShowLogin(false);
+        setShowRecovery(false);
         const hasOnboarded = localStorage.getItem('hasOnboarded');
-        if (!hasOnboarded) {
-          setShowOnboarding(true);
-        }
-        // If hasOnboarded but permission is unknown, show permission step only
-        // (handled by routing user back to onboarding)
-        else {
-          setShowOnboarding(true);
-        }
+        setShowOnboarding(!hasOnboarded);
       }
     }
-  }, [showSplash, permissionStatus]);
-
-  // Watch for permission revocation (window focus re-check via usePermission)
-  useEffect(() => {
-    if (!showSplash && permissionStatus === 'denied') {
-      setShowRecovery(true);
-      setShowOnboarding(false);
-    }
-  }, [permissionStatus, showSplash]);
+  }, [showSplash, permissionStatus, isLoggedIn]);
 
   const handlePermissionGranted = () => {
     grantPermission();
@@ -85,6 +75,15 @@ export default function App() {
     denyPermission();
     setShowOnboarding(false);
     setShowRecovery(true);
+  };
+
+  const handlePermissionSkipped = () => {
+    // Skip permission entirely and proceed to login/dashboard
+    skipPermission(); // This will set permission to 'granted' bypassing dev mode check
+    localStorage.setItem('hasOnboarded', 'true');
+    setShowOnboarding(false);
+    setShowRecovery(false);
+    setShowLogin(!isLoggedIn);
   };
 
   const handleOnboardingSkip = () => {
@@ -125,7 +124,10 @@ export default function App() {
             onComplete={handleOnboardingSkip}
             onPermissionGranted={handlePermissionGranted}
             onPermissionDenied={handlePermissionDenied}
+            onPermissionSkipped={handlePermissionSkipped}
           />
+        ) : showLogin ? (
+          <Login onComplete={() => setShowLogin(false)} />
         ) : showDashboard ? (
           <>
             <div className="flex-1 overflow-y-auto no-scrollbar relative animate-in fade-in duration-500 zoom-in-95">

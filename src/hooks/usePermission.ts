@@ -6,6 +6,7 @@ const PERMISSION_KEY = 'usagePermission';
 
 export function usePermission() {
   const [permissionStatus, setPermissionStatus] = useState<PermissionStatus>('unknown');
+  const [permissionError, setPermissionError] = useState<string | null>(null);
 
   // Read permission from localStorage on mount
   useEffect(() => {
@@ -32,19 +33,36 @@ export function usePermission() {
   }, []);
 
   const grantPermission = useCallback(() => {
+    // Check if we're in development mode
+    if (import.meta.env.DEV) {
+      setPermissionError('Cannot grant usage data permission in development mode. This feature requires a production build with proper system permissions.');
+      return;
+    }
+
+    // Clear any previous errors
+    setPermissionError(null);
     localStorage.setItem(PERMISSION_KEY, 'granted');
     setPermissionStatus('granted');
   }, []);
 
   const denyPermission = useCallback(() => {
+    setPermissionError(null);
     localStorage.setItem(PERMISSION_KEY, 'denied');
     setPermissionStatus('denied');
   }, []);
 
+  const skipPermission = useCallback(() => {
+    // Skip permission check (for development/demo purposes)
+    setPermissionError(null);
+    localStorage.setItem(PERMISSION_KEY, 'granted');
+    setPermissionStatus('granted');
+  }, []);
+
   const resetPermission = useCallback(() => {
+    setPermissionError(null);
     localStorage.removeItem(PERMISSION_KEY);
     setPermissionStatus('unknown');
   }, []);
 
-  return { permissionStatus, grantPermission, denyPermission, resetPermission };
+  return { permissionStatus, permissionError, grantPermission, denyPermission, skipPermission, resetPermission };
 }

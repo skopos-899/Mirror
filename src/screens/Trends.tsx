@@ -1,21 +1,24 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { cn } from '../lib/utils';
 import { FilterChips, AppRow } from '../components/Shared';
 import { useAppContext } from '../AppContext';
 import { useUsageData, CustomRange } from '../hooks/useUsageData';
 
-export default function Trends() {
-  const [filter, setFilter] = React.useState('7D');
-  const [customRange, setCustomRange] = React.useState<CustomRange | null>(null);
-  const [compare, setCompare] = React.useState(false);
-  const { isLoading } = useAppContext();
+import { GraphSystem } from '../components/GraphSystem';
 
-  const { sortedApps, stats, graphData } = useUsageData(filter, customRange);
+export default function Trends() {
+  const [filter, setFilter] = useState('7D');
+  const [customRange, setCustomRange] = useState<CustomRange | null>(null);
+  const [compare, setCompare] = useState(false);
+  const [focusUserId, setFocusUserId] = useState<string | null>(null);
+  const { isLoading, currentUser } = useAppContext();
+
+  const { sortedApps, stats, allUsersData, graphLabels } = useUsageData(filter, customRange);
   const { avgStr, maxStr, minStr, hasData } = stats;
-  const { linePath, fillPath, startDateStr, endDateStr } = graphData;
 
   return (
     <div className="flex flex-col w-full min-h-full pb-8">
-      <div className="px-4 pt-6 pb-2">
+      <div className="sticky top-0 z-50 bg-base/90 backdrop-blur-md px-4 pt-6 pb-4 border-b border-border-subtle/50">
         <h1 className="font-heading text-[1.25rem] text-primary">Trends</h1>
       </div>
       
@@ -23,6 +26,7 @@ export default function Trends() {
         <FilterChips 
           active={filter} 
           setActive={setFilter} 
+          customRange={customRange}
           onCustomRangeSelect={(start, end) => {
             setCustomRange({ start, end });
             setFilter('Custom');
@@ -30,64 +34,61 @@ export default function Trends() {
         />
       </div>
 
-      {/* Large Graph */}
-      <div className="w-full h-[200px] relative mt-6">
-        <div className="absolute top-0 right-4 z-10 flex gap-2">
+      {/* Large Advanced Graph */}
+      <div className="w-full h-[240px] relative mt-6 bg-surface-2/30">
+        <div className="absolute top-0 right-4 z-10 flex gap-4">
           <button 
-             onClick={() => setCompare(false)}
+             onClick={() => { setCompare(false); setFocusUserId(null); }}
              className={`font-mono text-[11px] transition-colors ${!compare ? 'text-primary' : 'text-ghost'}`}
           >
-            Solo
+            SOLO
           </button>
-          <span className="text-ghost text-[11px]">·</span>
           <button 
              onClick={() => setCompare(true)}
              className={`font-mono text-[11px] transition-colors ${compare ? 'text-primary' : 'text-ghost'}`}
           >
-            Compare
+            COMPARE
           </button>
         </div>
 
-        <div className="absolute inset-0 flex flex-col justify-between pt-4 pb-6 px-4">
-          <div className="w-full h-px border-t border-dashed border-graph-grid flex items-center">
-            <span className="font-mono text-[11px] text-ghost -mt-5">8h</span>
-          </div>
-          <div className="w-full h-px border-t border-dashed border-graph-grid flex items-center">
-            <span className="font-mono text-[11px] text-ghost -mt-5">4h</span>
-          </div>
-          <div className="w-full h-px border-t border-dashed border-graph-grid flex items-center">
-            <span className="font-mono text-[11px] text-ghost -mt-5">0h</span>
-          </div>
+        <div className="w-full h-full pt-8">
+           {hasData ? (
+             <GraphSystem 
+                data={allUsersData} 
+                height={200} 
+                showComparison={compare}
+                activeUserId={focusUserId}
+             />
+           ) : (
+             <div className="w-full h-full flex items-center justify-center">
+               <span className="font-mono text-xs text-ghost">NO BEHAVIORAL DATA</span>
+             </div>
+           )}
         </div>
 
-        <div className="absolute inset-0 px-10">
-          <svg className="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
-            {compare && (
-              <>
-                <path d="M 0,90 L 20,70 L 40,85 L 60,60 L 80,80 L 100,50" fill="none" stroke="var(--color-graph-compare)" strokeWidth="1" />
-                <path d="M 0,60 L 20,80 L 40,65 L 60,90 L 80,70 L 100,40" fill="none" stroke="var(--color-graph-compare)" strokeWidth="1" strokeDasharray="2,2" />
-              </>
-            )}
-            {hasData && (
-              <>
-                <path 
-                  d={fillPath}
-                  fill="var(--color-graph-fill)" 
-                />
-                <path 
-                  d={linePath}
-                  fill="none" 
-                  stroke="var(--color-graph-line)" 
-                  strokeWidth="1.5" 
-                  vectorEffect="non-scaling-stroke"
-                />
-              </>
-            )}
-          </svg>
-        </div>
-        <div className="absolute bottom-0 left-4 font-mono text-[11px] text-ghost">{startDateStr}</div>
-        <div className="absolute bottom-0 right-4 font-mono text-[11px] text-ghost">{endDateStr}</div>
+        <div className="absolute bottom-1 left-4 font-mono text-[10px] text-ghost/50">{graphLabels.startDateStr}</div>
+        <div className="absolute bottom-1 right-4 font-mono text-[10px] text-ghost/50">{graphLabels.endDateStr}</div>
       </div>
+
+      {/* Comparison Legend */}
+      {compare && (
+        <div className="px-4 mt-4 flex gap-2 overflow-x-auto no-scrollbar py-2">
+          {allUsersData.map(user => (
+            <button 
+              key={user.userId}
+              onClick={() => setFocusUserId(focusUserId === user.userId ? null : user.userId)}
+              className={cn(
+                "shrink-0 px-3 py-1.5 rounded-sm border font-mono text-[10px] transition-all",
+                focusUserId === user.userId 
+                  ? "bg-primary text-inverse border-primary shadow-lg scale-105" 
+                  : "bg-surface border-border-subtle text-secondary"
+              )}
+            >
+              {user.userName.toUpperCase()}
+            </button>
+          ))}
+        </div>
+      )}
 
       {/* Weekly Summary Row */}
       <div className="grid grid-cols-3 gap-3 px-4 mt-8">

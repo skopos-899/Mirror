@@ -2,7 +2,12 @@ import React, { useState } from 'react';
 import { cn } from '../lib/utils';
 import { CustomDatePicker } from './CustomDatePicker';
 
-export function FilterChips({ active, setActive, onCustomRangeSelect }: { active: string, setActive: (f: string) => void, onCustomRangeSelect?: (start: Date, end: Date) => void }) {
+export function FilterChips({ active, setActive, onCustomRangeSelect, customRange }: { 
+  active: string, 
+  setActive: (f: string) => void, 
+  onCustomRangeSelect?: (start: Date, end: Date) => void,
+  customRange?: { start: Date, end: Date } | null
+}) {
   const chips = ["Today", "3D", "7D", "14D", "30D", "Custom"];
   const [showDatePicker, setShowDatePicker] = useState(false);
 
@@ -13,25 +18,34 @@ export function FilterChips({ active, setActive, onCustomRangeSelect }: { active
     }
   };
   
+  const formatRange = (range: { start: Date, end: Date }) => {
+    const s = range.start.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+    const e = range.end.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+    return `${s} - ${e}`;
+  };
+
   return (
     <>
-      <div className="flex py-2 gap-3 overflow-x-auto no-scrollbar pointer-events-auto">
-        {chips.map((chip, index) => (
-          <button
-            key={chip}
-            onClick={() => handleChipClick(chip)}
-            className={cn(
-              "shrink-0 px-[14px] py-[6px] rounded-pill font-mono text-[11px] whitespace-nowrap transition-colors duration-140",
-              active === chip 
-                ? "bg-white-full text-inverse" 
-                : "bg-surface-2 text-secondary",
-              index === 0 && "ml-4",
-              index === chips.length - 1 && "mr-4"
-            )}
-          >
-            {chip}
-          </button>
-        ))}
+      <div className="relative w-full overflow-hidden">
+        <div className="flex py-2 gap-3 overflow-x-auto no-scrollbar px-4 touch-pan-x">
+          {chips.map((chip, index) => (
+            <button
+              key={chip}
+              onClick={() => handleChipClick(chip)}
+              className={cn(
+                "shrink-0 px-[14px] py-[6px] rounded-pill font-mono text-[11px] whitespace-nowrap transition-colors duration-140 select-none",
+                active === chip 
+                  ? "bg-white-full text-inverse" 
+                  : "bg-surface-2 text-secondary"
+              )}
+            >
+              {chip === "Custom" && customRange ? formatRange(customRange) : chip}
+            </button>
+          ))}
+        </div>
+        {/* Edge Fade Masks */}
+        <div className="absolute top-0 left-0 bottom-0 w-8 bg-gradient-to-r from-base to-transparent pointer-events-none" />
+        <div className="absolute top-0 right-0 bottom-0 w-8 bg-gradient-to-l from-base to-transparent pointer-events-none" />
       </div>
       {showDatePicker && (
         <CustomDatePicker 
@@ -69,39 +83,29 @@ import { useAppContext } from '../AppContext';
 
 import { useUsageData, CustomRange } from '../hooks/useUsageData';
 
+import { GraphSystem } from './GraphSystem';
+
 export function MiniGraph({ filter = '7D', customRange = null }: { filter?: string, customRange?: CustomRange | null }) {
-  const { isLoading, stats, graphData } = useUsageData(filter, customRange);
-  const { linePath, fillPath, startDateStr, endDateStr } = graphData;
+  const { isLoading, stats, allUsersData, graphLabels } = useUsageData(filter, customRange);
   const { hasData } = stats;
 
   return (
-    <div className="w-full h-[120px] relative mt-4">
-      <div className="absolute inset-0 flex flex-col justify-between pt-2 pb-6 px-4">
-        {[1, 2, 3, 4].map((i) => (
-          <div key={i} className="w-full h-px border-t border-dashed border-graph-grid" />
-        ))}
-      </div>
-      <div className="absolute inset-0 px-4">
-        <svg className="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
-          {hasData && (
-             <>
-                <path 
-                  d={fillPath}
-                  fill="var(--color-graph-fill)" 
-                />
-                <path 
-                  d={linePath}
-                  fill="none" 
-                  stroke="var(--color-graph-line)" 
-                  strokeWidth="1.5" 
-                  vectorEffect="non-scaling-stroke"
-                />
-             </>
-          )}
-        </svg>
-      </div>
-      <div className="absolute bottom-0 left-4 font-mono text-[11px] text-ghost">{startDateStr}</div>
-      <div className="absolute bottom-0 right-4 font-mono text-[11px] text-ghost">{endDateStr}</div>
+    <div className="w-full h-[240px] relative mt-4 bg-surface-2/30 rounded-card overflow-hidden pt-6">
+      {isLoading ? (
+        <div className="w-full h-full bg-surface-2 animate-pulse" />
+      ) : hasData ? (
+        <GraphSystem 
+          data={allUsersData} 
+          height={200} 
+          showComparison={false} 
+        />
+      ) : (
+        <div className="w-full h-full flex items-center justify-center border border-dashed border-border-subtle">
+           <span className="font-mono text-[10px] text-ghost">NO DATA FOR {filter.toUpperCase()}</span>
+        </div>
+      )}
+      <div className="absolute bottom-1 left-4 font-mono text-[10px] text-ghost/50">{graphLabels.startDateStr}</div>
+      <div className="absolute bottom-1 right-4 font-mono text-[10px] text-ghost/50">{graphLabels.endDateStr}</div>
     </div>
   );
 }

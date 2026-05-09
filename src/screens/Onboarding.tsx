@@ -5,9 +5,10 @@ interface OnboardingProps {
   onComplete: () => void;
   onPermissionGranted: () => void;
   onPermissionDenied: () => void;
+  onPermissionSkipped: () => void;
 }
 
-export default function Onboarding({ onComplete, onPermissionGranted, onPermissionDenied }: OnboardingProps) {
+export default function Onboarding({ onComplete, onPermissionGranted, onPermissionDenied, onPermissionSkipped }: OnboardingProps) {
   const [step, setStep] = useState(1);
   const [showBatteryTip, setShowBatteryTip] = useState(false);
   const [isGranting, setIsGranting] = useState(false);
@@ -213,6 +214,12 @@ export default function Onboarding({ onComplete, onPermissionGranted, onPermissi
               className="w-full bg-primary text-inverse font-heading rounded-md py-4 text-center transition-all hover:opacity-90 active:scale-[0.98] disabled:opacity-60"
             >
               {isGranting ? "Verifying..." : "Grant Usage Access →"}
+            </button>
+            <button
+              onClick={onPermissionSkipped}
+              className="w-full bg-surface-2 text-primary font-body text-[13px] py-3 text-center rounded-md hover:bg-surface-3 transition-colors"
+            >
+              Skip for now →
             </button>
             <button
               onClick={onPermissionDenied}
