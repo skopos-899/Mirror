@@ -1,0 +1,1916 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "vite.config.ts",
+      "file_type": "code",
+      "source_file": "vite.config.ts",
+      "source_location": "L1",
+      "id": "vite_config_ts",
+      "community": 5,
+      "norm_label": "vite.config.ts"
+    },
+    {
+      "label": "env",
+      "file_type": "code",
+      "source_file": "vite.config.ts",
+      "source_location": "L7",
+      "id": "mirror_updated_main_vite_config_env",
+      "community": 5,
+      "norm_label": "env"
+    },
+    {
+      "label": "App.tsx",
+      "file_type": "code",
+      "source_file": "src/App.tsx",
+      "source_location": "L1",
+      "id": "src_app_tsx",
+      "community": 2,
+      "norm_label": "app.tsx"
+    },
+    {
+      "label": "Splash()",
+      "file_type": "code",
+      "source_file": "src/App.tsx",
+      "source_location": "L11",
+      "id": "src_app_splash",
+      "community": 2,
+      "norm_label": "splash()"
+    },
+    {
+      "label": "App()",
+      "file_type": "code",
+      "source_file": "src/App.tsx",
+      "source_location": "L31",
+      "id": "src_app_app",
+      "community": 2,
+      "norm_label": "app()"
+    },
+    {
+      "label": "AppContext.tsx",
+      "file_type": "code",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L1",
+      "id": "src_appcontext_tsx",
+      "community": 0,
+      "norm_label": "appcontext.tsx"
+    },
+    {
+      "label": "User",
+      "file_type": "code",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L4",
+      "id": "src_appcontext_user",
+      "community": 0,
+      "norm_label": "user"
+    },
+    {
+      "label": "UsageRecord",
+      "file_type": "code",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L10",
+      "id": "src_appcontext_usagerecord",
+      "community": 0,
+      "norm_label": "usagerecord"
+    },
+    {
+      "label": "AppUsageRecord",
+      "file_type": "code",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L17",
+      "id": "src_appcontext_appusagerecord",
+      "community": 0,
+      "norm_label": "appusagerecord"
+    },
+    {
+      "label": "SyncStatus",
+      "file_type": "code",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L25",
+      "id": "src_appcontext_syncstatus",
+      "community": 0,
+      "norm_label": "syncstatus"
+    },
+    {
+      "label": "AppContextType",
+      "file_type": "code",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L27",
+      "id": "src_appcontext_appcontexttype",
+      "community": 0,
+      "norm_label": "appcontexttype"
+    },
+    {
+      "label": "AppContext",
+      "file_type": "code",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L44",
+      "id": "src_appcontext_appcontext",
+      "community": 0,
+      "norm_label": "appcontext"
+    },
+    {
+      "label": "getTodayStr()",
+      "file_type": "code",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L49",
+      "id": "src_appcontext_gettodaystr",
+      "community": 0,
+      "norm_label": "gettodaystr()"
+    },
+    {
+      "label": "getMsUntil1155PM()",
+      "file_type": "code",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L55",
+      "id": "src_appcontext_getmsuntil1155pm",
+      "community": 0,
+      "norm_label": "getmsuntil1155pm()"
+    },
+    {
+      "label": "AppProvider()",
+      "file_type": "code",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L68",
+      "id": "src_appcontext_appprovider",
+      "community": 0,
+      "norm_label": "appprovider()"
+    },
+    {
+      "label": "useAppContext()",
+      "file_type": "code",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L256",
+      "id": "src_appcontext_useappcontext",
+      "community": 3,
+      "norm_label": "useappcontext()"
+    },
+    {
+      "label": "main.tsx",
+      "file_type": "code",
+      "source_file": "src/main.tsx",
+      "source_location": "L1",
+      "id": "src_main_tsx",
+      "community": 0,
+      "norm_label": "main.tsx"
+    },
+    {
+      "label": "CustomDatePicker.tsx",
+      "file_type": "code",
+      "source_file": "src/components/CustomDatePicker.tsx",
+      "source_location": "L1",
+      "id": "src_components_customdatepicker_tsx",
+      "community": 1,
+      "norm_label": "customdatepicker.tsx"
+    },
+    {
+      "label": "CustomDatePickerProps",
+      "file_type": "code",
+      "source_file": "src/components/CustomDatePicker.tsx",
+      "source_location": "L5",
+      "id": "components_customdatepicker_customdatepickerprops",
+      "community": 1,
+      "norm_label": "customdatepickerprops"
+    },
+    {
+      "label": "MONTHS",
+      "file_type": "code",
+      "source_file": "src/components/CustomDatePicker.tsx",
+      "source_location": "L10",
+      "id": "components_customdatepicker_months",
+      "community": 1,
+      "norm_label": "months"
+    },
+    {
+      "label": "CustomDatePicker()",
+      "file_type": "code",
+      "source_file": "src/components/CustomDatePicker.tsx",
+      "source_location": "L15",
+      "id": "components_customdatepicker_customdatepicker",
+      "community": 1,
+      "norm_label": "customdatepicker()"
+    },
+    {
+      "label": "Navigation.tsx",
+      "file_type": "code",
+      "source_file": "src/components/Navigation.tsx",
+      "source_location": "L1",
+      "id": "src_components_navigation_tsx",
+      "community": 2,
+      "norm_label": "navigation.tsx"
+    },
+    {
+      "label": "Navigation()",
+      "file_type": "code",
+      "source_file": "src/components/Navigation.tsx",
+      "source_location": "L5",
+      "id": "components_navigation_navigation",
+      "community": 2,
+      "norm_label": "navigation()"
+    },
+    {
+      "label": "Shared.tsx",
+      "file_type": "code",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L1",
+      "id": "src_components_shared_tsx",
+      "community": 1,
+      "norm_label": "shared.tsx"
+    },
+    {
+      "label": "FilterChips()",
+      "file_type": "code",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L5",
+      "id": "components_shared_filterchips",
+      "community": 1,
+      "norm_label": "filterchips()"
+    },
+    {
+      "label": "InsightCard()",
+      "file_type": "code",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L49",
+      "id": "components_shared_insightcard",
+      "community": 1,
+      "norm_label": "insightcard()"
+    },
+    {
+      "label": "MiniGraph()",
+      "file_type": "code",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L72",
+      "id": "components_shared_minigraph",
+      "community": 3,
+      "norm_label": "minigraph()"
+    },
+    {
+      "label": "AppRow()",
+      "file_type": "code",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L109",
+      "id": "components_shared_approw",
+      "community": 1,
+      "norm_label": "approw()"
+    },
+    {
+      "label": "usePermission.ts",
+      "file_type": "code",
+      "source_file": "src/hooks/usePermission.ts",
+      "source_location": "L1",
+      "id": "src_hooks_usepermission_ts",
+      "community": 2,
+      "norm_label": "usepermission.ts"
+    },
+    {
+      "label": "PermissionStatus",
+      "file_type": "code",
+      "source_file": "src/hooks/usePermission.ts",
+      "source_location": "L3",
+      "id": "hooks_usepermission_permissionstatus",
+      "community": 2,
+      "norm_label": "permissionstatus"
+    },
+    {
+      "label": "usePermission()",
+      "file_type": "code",
+      "source_file": "src/hooks/usePermission.ts",
+      "source_location": "L7",
+      "id": "hooks_usepermission_usepermission",
+      "community": 2,
+      "norm_label": "usepermission()"
+    },
+    {
+      "label": "useUsageData.ts",
+      "file_type": "code",
+      "source_file": "src/hooks/useUsageData.ts",
+      "source_location": "L1",
+      "id": "src_hooks_useusagedata_ts",
+      "community": 3,
+      "norm_label": "useusagedata.ts"
+    },
+    {
+      "label": "CustomRange",
+      "file_type": "code",
+      "source_file": "src/hooks/useUsageData.ts",
+      "source_location": "L4",
+      "id": "hooks_useusagedata_customrange",
+      "community": 3,
+      "norm_label": "customrange"
+    },
+    {
+      "label": "useUsageData()",
+      "file_type": "code",
+      "source_file": "src/hooks/useUsageData.ts",
+      "source_location": "L9",
+      "id": "hooks_useusagedata_useusagedata",
+      "community": 3,
+      "norm_label": "useusagedata()"
+    },
+    {
+      "label": "api.ts",
+      "file_type": "code",
+      "source_file": "src/lib/api.ts",
+      "source_location": "L1",
+      "id": "src_lib_api_ts",
+      "community": 0,
+      "norm_label": "api.ts"
+    },
+    {
+      "label": "fetchCircleData()",
+      "file_type": "code",
+      "source_file": "src/lib/api.ts",
+      "source_location": "L6",
+      "id": "lib_api_fetchcircledata",
+      "community": 0,
+      "norm_label": "fetchcircledata()"
+    },
+    {
+      "label": "updateUserNameInSheet()",
+      "file_type": "code",
+      "source_file": "src/lib/api.ts",
+      "source_location": "L20",
+      "id": "lib_api_updateusernameinsheet",
+      "community": 0,
+      "norm_label": "updateusernameinsheet()"
+    },
+    {
+      "label": "syncDailyUsage()",
+      "file_type": "code",
+      "source_file": "src/lib/api.ts",
+      "source_location": "L37",
+      "id": "lib_api_syncdailyusage",
+      "community": 0,
+      "norm_label": "syncdailyusage()"
+    },
+    {
+      "label": "data.ts",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L1",
+      "id": "src_lib_data_ts",
+      "community": 3,
+      "norm_label": "data.ts"
+    },
+    {
+      "label": "filterChips",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L1",
+      "id": "lib_data_filterchips",
+      "community": 3,
+      "norm_label": "filterchips"
+    },
+    {
+      "label": "mockUsageData",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L3",
+      "id": "lib_data_mockusagedata",
+      "community": 3,
+      "norm_label": "mockusagedata"
+    },
+    {
+      "label": "userCircle",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L13",
+      "id": "lib_data_usercircle",
+      "community": 3,
+      "norm_label": "usercircle"
+    },
+    {
+      "label": "mockApps",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L19",
+      "id": "lib_data_mockapps",
+      "community": 3,
+      "norm_label": "mockapps"
+    },
+    {
+      "label": "utils.ts",
+      "file_type": "code",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L1",
+      "id": "src_lib_utils_ts",
+      "community": 1,
+      "norm_label": "utils.ts"
+    },
+    {
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L4",
+      "id": "lib_utils_cn",
+      "community": 1,
+      "norm_label": "cn()"
+    },
+    {
+      "label": "Dashboard.tsx",
+      "file_type": "code",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L1",
+      "id": "src_screens_dashboard_tsx",
+      "community": 3,
+      "norm_label": "dashboard.tsx"
+    },
+    {
+      "label": "Dashboard()",
+      "file_type": "code",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L8",
+      "id": "screens_dashboard_dashboard",
+      "community": 3,
+      "norm_label": "dashboard()"
+    },
+    {
+      "label": "Leaderboard.tsx",
+      "file_type": "code",
+      "source_file": "src/screens/Leaderboard.tsx",
+      "source_location": "L1",
+      "id": "src_screens_leaderboard_tsx",
+      "community": 1,
+      "norm_label": "leaderboard.tsx"
+    },
+    {
+      "label": "Leaderboard()",
+      "file_type": "code",
+      "source_file": "src/screens/Leaderboard.tsx",
+      "source_location": "L6",
+      "id": "screens_leaderboard_leaderboard",
+      "community": 1,
+      "norm_label": "leaderboard()"
+    },
+    {
+      "label": "Onboarding.tsx",
+      "file_type": "code",
+      "source_file": "src/screens/Onboarding.tsx",
+      "source_location": "L1",
+      "id": "src_screens_onboarding_tsx",
+      "community": 1,
+      "norm_label": "onboarding.tsx"
+    },
+    {
+      "label": "OnboardingProps",
+      "file_type": "code",
+      "source_file": "src/screens/Onboarding.tsx",
+      "source_location": "L4",
+      "id": "screens_onboarding_onboardingprops",
+      "community": 1,
+      "norm_label": "onboardingprops"
+    },
+    {
+      "label": "Onboarding()",
+      "file_type": "code",
+      "source_file": "src/screens/Onboarding.tsx",
+      "source_location": "L10",
+      "id": "screens_onboarding_onboarding",
+      "community": 1,
+      "norm_label": "onboarding()"
+    },
+    {
+      "label": "PermissionRecovery.tsx",
+      "file_type": "code",
+      "source_file": "src/screens/PermissionRecovery.tsx",
+      "source_location": "L1",
+      "id": "src_screens_permissionrecovery_tsx",
+      "community": 2,
+      "norm_label": "permissionrecovery.tsx"
+    },
+    {
+      "label": "PermissionRecoveryProps",
+      "file_type": "code",
+      "source_file": "src/screens/PermissionRecovery.tsx",
+      "source_location": "L3",
+      "id": "screens_permissionrecovery_permissionrecoveryprops",
+      "community": 2,
+      "norm_label": "permissionrecoveryprops"
+    },
+    {
+      "label": "PermissionRecovery()",
+      "file_type": "code",
+      "source_file": "src/screens/PermissionRecovery.tsx",
+      "source_location": "L7",
+      "id": "screens_permissionrecovery_permissionrecovery",
+      "community": 2,
+      "norm_label": "permissionrecovery()"
+    },
+    {
+      "label": "Settings.tsx",
+      "file_type": "code",
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L1",
+      "id": "src_screens_settings_tsx",
+      "community": 2,
+      "norm_label": "settings.tsx"
+    },
+    {
+      "label": "SectionDivider()",
+      "file_type": "code",
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L5",
+      "id": "screens_settings_sectiondivider",
+      "community": 2,
+      "norm_label": "sectiondivider()"
+    },
+    {
+      "label": "formatSyncTime()",
+      "file_type": "code",
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L9",
+      "id": "screens_settings_formatsynctime",
+      "community": 2,
+      "norm_label": "formatsynctime()"
+    },
+    {
+      "label": "Settings()",
+      "file_type": "code",
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L18",
+      "id": "screens_settings_settings",
+      "community": 2,
+      "norm_label": "settings()"
+    },
+    {
+      "label": "Trends.tsx",
+      "file_type": "code",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L1",
+      "id": "src_screens_trends_tsx",
+      "community": 3,
+      "norm_label": "trends.tsx"
+    },
+    {
+      "label": "Trends()",
+      "file_type": "code",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L6",
+      "id": "screens_trends_trends",
+      "community": 3,
+      "norm_label": "trends()"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 4,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Run and deploy your AI Studio app",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "id": "mirror_updated_main_readme_run_and_deploy_your_ai_studio_app",
+      "community": 4,
+      "norm_label": "run and deploy your ai studio app"
+    },
+    {
+      "label": "Run Locally",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L11",
+      "id": "mirror_updated_main_readme_run_locally",
+      "community": 4,
+      "norm_label": "run locally"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vite.config.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "vite_config_ts",
+      "target": "mirror_updated_main_vite_config_env"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_components_navigation_tsx"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_tsx",
+      "target": "components_navigation_navigation"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_screens_dashboard_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_screens_leaderboard_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_screens_settings_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_screens_trends_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_screens_onboarding_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_screens_permissionrecovery_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_hooks_usepermission_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_app_tsx",
+      "target": "hooks_usepermission_usepermission",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_app_splash"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_app_app"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_tsx",
+      "target": "src_app_tsx"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/App.tsx",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "src_app_app",
+      "target": "hooks_usepermission_usepermission"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "src_lib_api_ts"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "lib_api_fetchcircledata"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "lib_api_syncdailyusage"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "lib_api_updateusernameinsheet"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "src_appcontext_user"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "src_appcontext_usagerecord"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "src_appcontext_appusagerecord"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "src_appcontext_syncstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "src_appcontext_appcontexttype"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L39",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "src_appcontext_appcontext"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "src_appcontext_gettodaystr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "src_appcontext_getmsuntil1155pm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L41",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "src_appcontext_appprovider"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/AppContext.tsx",
+      "source_location": "L102",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_appcontext_tsx",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_tsx",
+      "target": "src_appcontext_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L68",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "src_appcontext_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/hooks/useUsageData.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_hooks_useusagedata_ts",
+      "target": "src_appcontext_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "src_appcontext_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Leaderboard.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_leaderboard_tsx",
+      "target": "src_appcontext_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_settings_tsx",
+      "target": "src_appcontext_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_trends_tsx",
+      "target": "src_appcontext_tsx"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_tsx",
+      "target": "src_appcontext_appprovider"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L68",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/hooks/useUsageData.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_hooks_useusagedata_ts",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Leaderboard.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_leaderboard_tsx",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_settings_tsx",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_trends_tsx",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/hooks/useUsageData.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "hooks_useusagedata_useusagedata",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "screens_dashboard_dashboard",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/screens/Leaderboard.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "screens_leaderboard_leaderboard",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "screens_settings_settings",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "screens_trends_trends",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "components_shared_minigraph",
+      "target": "src_appcontext_useappcontext"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/CustomDatePicker.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_customdatepicker_tsx",
+      "target": "src_lib_utils_ts"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/CustomDatePicker.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_customdatepicker_tsx",
+      "target": "lib_utils_cn"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/CustomDatePicker.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_customdatepicker_tsx",
+      "target": "components_customdatepicker_customdatepickerprops"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/CustomDatePicker.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_customdatepicker_tsx",
+      "target": "components_customdatepicker_months"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/CustomDatePicker.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_customdatepicker_tsx",
+      "target": "components_customdatepicker_customdatepicker"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "src_components_customdatepicker_tsx"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "components_customdatepicker_customdatepicker"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/CustomDatePicker.tsx",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "components_customdatepicker_customdatepicker",
+      "target": "lib_utils_cn"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Navigation.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_navigation_tsx",
+      "target": "src_lib_utils_ts"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Navigation.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_navigation_tsx",
+      "target": "lib_utils_cn"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Navigation.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_navigation_tsx",
+      "target": "components_navigation_navigation"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "src_lib_utils_ts"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "lib_utils_cn"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "components_shared_filterchips"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "components_shared_insightcard"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L70",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "src_hooks_useusagedata_ts"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L70",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "hooks_useusagedata_useusagedata"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L70",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "hooks_useusagedata_customrange"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L70",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "components_shared_minigraph"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L141",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_shared_tsx",
+      "target": "components_shared_approw"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "src_components_shared_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Leaderboard.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_leaderboard_tsx",
+      "target": "src_components_shared_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_trends_tsx",
+      "target": "src_components_shared_tsx"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "components_shared_filterchips"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Leaderboard.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_leaderboard_tsx",
+      "target": "components_shared_filterchips"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_trends_tsx",
+      "target": "components_shared_filterchips"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "components_shared_insightcard"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "components_shared_minigraph"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "components_shared_minigraph",
+      "target": "hooks_useusagedata_useusagedata"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "components_shared_approw"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_trends_tsx",
+      "target": "components_shared_approw"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Shared.tsx",
+      "source_location": "L153",
+      "weight": 1.0,
+      "source": "components_shared_approw",
+      "target": "lib_utils_cn"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/hooks/usePermission.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_hooks_usepermission_ts",
+      "target": "hooks_usepermission_permissionstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/hooks/usePermission.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_hooks_usepermission_ts",
+      "target": "hooks_usepermission_usepermission",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_screens_settings_tsx",
+      "target": "src_hooks_usepermission_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_screens_settings_tsx",
+      "target": "hooks_usepermission_usepermission",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "screens_settings_settings",
+      "target": "hooks_usepermission_usepermission"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/hooks/useUsageData.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_hooks_useusagedata_ts",
+      "target": "hooks_useusagedata_customrange"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/hooks/useUsageData.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_hooks_useusagedata_ts",
+      "target": "hooks_useusagedata_useusagedata"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "src_hooks_useusagedata_ts"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_trends_tsx",
+      "target": "src_hooks_useusagedata_ts"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "hooks_useusagedata_customrange"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_trends_tsx",
+      "target": "hooks_useusagedata_customrange"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "hooks_useusagedata_useusagedata"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_trends_tsx",
+      "target": "hooks_useusagedata_useusagedata"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "screens_dashboard_dashboard",
+      "target": "hooks_useusagedata_useusagedata"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "screens_trends_trends",
+      "target": "hooks_useusagedata_useusagedata"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/api.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_lib_api_ts",
+      "target": "lib_api_fetchcircledata"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/api.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_lib_api_ts",
+      "target": "lib_api_updateusernameinsheet"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/api.ts",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_lib_api_ts",
+      "target": "lib_api_syncdailyusage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_filterchips"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_mockusagedata"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_usercircle"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_mockapps"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "src_lib_data_ts"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_trends_tsx",
+      "target": "src_lib_data_ts"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "lib_data_mockapps"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_trends_tsx",
+      "target": "lib_data_mockapps"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_lib_utils_ts",
+      "target": "lib_utils_cn"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Leaderboard.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_leaderboard_tsx",
+      "target": "src_lib_utils_ts"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Onboarding.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_onboarding_tsx",
+      "target": "src_lib_utils_ts"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Leaderboard.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_leaderboard_tsx",
+      "target": "lib_utils_cn"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Onboarding.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_onboarding_tsx",
+      "target": "lib_utils_cn"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Dashboard.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_dashboard_tsx",
+      "target": "screens_dashboard_dashboard"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Leaderboard.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_leaderboard_tsx",
+      "target": "screens_leaderboard_leaderboard"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Onboarding.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_screens_onboarding_tsx",
+      "target": "screens_onboarding_onboardingprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Onboarding.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_onboarding_tsx",
+      "target": "screens_onboarding_onboarding"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/PermissionRecovery.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_screens_permissionrecovery_tsx",
+      "target": "screens_permissionrecovery_permissionrecoveryprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/PermissionRecovery.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_screens_permissionrecovery_tsx",
+      "target": "screens_permissionrecovery_permissionrecovery",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_settings_tsx",
+      "target": "screens_settings_sectiondivider"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_screens_settings_tsx",
+      "target": "screens_settings_formatsynctime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_settings_tsx",
+      "target": "screens_settings_settings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Settings.tsx",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "screens_settings_settings",
+      "target": "screens_settings_formatsynctime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/screens/Trends.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_screens_trends_tsx",
+      "target": "screens_trends_trends"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_md",
+      "target": "mirror_updated_main_readme_run_and_deploy_your_ai_studio_app"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mirror_updated_main_readme_run_and_deploy_your_ai_studio_app",
+      "target": "mirror_updated_main_readme_run_locally"
+    }
+  ],
+  "hyperedges": []
+}

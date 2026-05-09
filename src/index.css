@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500&family=Geist:wght@100..900&family=Syne:wght@400..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "DM Mono", monospace;
+  --font-heading: "Syne", sans-serif;
+  --font-body: "Geist", sans-serif;
+
+  /* Strict Grayscale Palette */
+  --color-base: #0A0A0A;
+  --color-surface: #111111;
+  --color-surface-2: #1A1A1A;
+  --color-surface-3: #222222;
+  
+  --color-primary: #F0F0F0;
+  --color-secondary: #888888;
+  --color-ghost: #444444;
+  --color-inverse: #0A0A0A;
+
+  /* Semantic Data States */
+  --color-streak-fire: #E8E8E8;
+  --color-streak-stable: #606060;
+  --color-streak-broken: #2A2A2A;
+
+  --color-delta-up: #C8C8C8;
+  --color-delta-down: #505050;
+  --color-delta-neutral: #383838;
+
+  --color-rank-1: #F0F0F0;
+  --color-rank-2: #888888;
+  --color-rank-3: #444444;
+
+  /* Graph */
+  --color-graph-line: #DEDEDE;
+  --color-graph-fill: rgba(240, 240, 240, 0.05);
+  --color-graph-grid: #1E1E1E;
+  --color-graph-axis: #333333;
+  --color-graph-compare: #505050;
+
+  /* Structural */
+  --color-border-subtle: #1E1E1E;
+  --color-border-strong: #2E2E2E;
+  --color-white-full: #FFFFFF;
+
+  /* Spacing */
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-7: 32px;
+  --spacing-8: 40px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-card: 12px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.4), 0 4px 12px rgba(0,0,0,0.3);
+  --shadow-modal: 0 8px 40px rgba(0,0,0,0.7);
+}
+
+body {
+  background-color: var(--color-base);
+  color: var(--color-primary);
+  font-family: var(--font-body);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide scrollbar completely to adhere to monastic aesthetic */
+::-webkit-scrollbar {
+  display: none;
+}
+* {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+

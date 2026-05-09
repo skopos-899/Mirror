@@ -1,0 +1,86 @@
+{
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\vite.config.ts": {
+    "mtime": 1778246826.4727364,
+    "hash": "60785666fc59d0906be7385d87a7e2c1"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\App.tsx": {
+    "mtime": 1778251794.6686475,
+    "hash": "11ec4ecb0c7bc737a9184970a6016cfe"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\AppContext.tsx": {
+    "mtime": 1778251835.5170174,
+    "hash": "2ad84ca2d75c40668a31ef7490458f3b"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\main.tsx": {
+    "mtime": 1778246826.5132892,
+    "hash": "f7c354343b2e439f7ff4e982187163e0"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\components\\CustomDatePicker.tsx": {
+    "mtime": 1778246826.5228782,
+    "hash": "37bb08ea9d7074c7412665bcb1376d2d"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\components\\Navigation.tsx": {
+    "mtime": 1778246826.5289712,
+    "hash": "7bdfbe49c1c22d84beff31c1f9b8541a"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\components\\Shared.tsx": {
+    "mtime": 1778248752.8490386,
+    "hash": "bbd4c3ac8e95ccbc2bd215fb029c0b33"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\hooks\\usePermission.ts": {
+    "mtime": 1778251702.767092,
+    "hash": "3cc82063aa5608f312d259ce2e116fe9"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\hooks\\useUsageData.ts": {
+    "mtime": 1778248951.990306,
+    "hash": "a10e47f3463c0b1a91e3abdf17805909"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\lib\\api.ts": {
+    "mtime": 1778246826.5467632,
+    "hash": "120d7c2ac0624da11342bc492dcff898"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\lib\\data.ts": {
+    "mtime": 1778246826.5528553,
+    "hash": "5c73eeeb2705a30d3e1e7037dc74e4d0"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\lib\\utils.ts": {
+    "mtime": 1778246826.5578694,
+    "hash": "618d00bf4537ce84f9ba62c5b215fb30"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\screens\\Dashboard.tsx": {
+    "mtime": 1778248592.55182,
+    "hash": "4cc326b1bc5090df61df53b4b0077544"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\screens\\Leaderboard.tsx": {
+    "mtime": 1778246826.5729735,
+    "hash": "0531416009ed9919b875884ec422fbea"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\screens\\Onboarding.tsx": {
+    "mtime": 1778251747.4639993,
+    "hash": "c73fb9eff0517c022185b4526c791a7a"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\screens\\PermissionRecovery.tsx": {
+    "mtime": 1778251766.551955,
+    "hash": "54ef423543c7d7011e5360d4a9073c49"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\screens\\Settings.tsx": {
+    "mtime": 1778251876.3493462,
+    "hash": "13dbfec1494f04d9c5039d2741b2642c"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\src\\screens\\Trends.tsx": {
+    "mtime": 1778248654.1014292,
+    "hash": "4e40221d44595ae08161a722bdd005f9"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\google_sheets_integration_plan.txt": {
+    "mtime": 1778246826.431041,
+    "hash": "8273e07973e389e98deab6953e04bbc1"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\index.html": {
+    "mtime": 1778246826.438634,
+    "hash": "c6cdc88c3abec682e37d1f35b7b4ad0b"
+  },
+  "D:\\Mirror_Updated-main\\Mirror_Updated-main\\README.md": {
+    "mtime": 1778246826.4240158,
+    "hash": "989db435fa1bd015f973691516791f7c"
+  }
+}

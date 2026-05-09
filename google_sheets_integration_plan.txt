@@ -1,0 +1,214 @@
+GOOGLE SHEETS INTEGRATION PLAN
+
+This document outlines the architecture, database schema, and Google Apps Script (GAS) code required to use Google Sheets as the backend database for the Screentime Mirror app.
+
+=========================================
+1. GOOGLE SHEETS STRUCTURE (DATABASE SCHEMA)
+=========================================
+
+Create a new Google Sheet and create three tabs with the following names and exact column headers in row 1:
+
+Sheet Tab 1: "Users"
+- Column A: UserId (String, unique identifier for the user)
+- Column B: Name (String, user's display name)
+- Column C: Email (String)
+- Column D: CircleId (String, to group the 3 users together)
+
+Sheet Tab 2: "DailyUsage"
+- Column A: UserId (String, matches Users tab)
+- Column B: Date (String, format YYYY-MM-DD)
+- Column C: TotalMinutes (Number)
+- Column D: SyncTimestamp (String, ISO format)
+
+Sheet Tab 3: "AppUsage"
+- Column A: UserId (String)
+- Column B: Date (String, format YYYY-MM-DD)
+- Column C: AppName (String)
+- Column D: Category (String)
+- Column E: DurationMinutes (Number)
+
+
+=========================================
+2. GOOGLE APPS SCRIPT (GAS) CODE
+=========================================
+
+1. Open your Google Sheet.
+2. Go to Extensions > Apps Script.
+3. Delete any existing code and paste the following code into Code.gs.
+4. Click Deploy > New deployment.
+5. Select type: Web app.
+6. Set "Execute as" to "Me".
+7. Set "Who has access" to "Anyone" (so the React app can call it without complex OAuth initially, or lock it down later).
+8. Copy the Web App URL provided.
+
+```javascript
+// ====== Code.gs ======
+
+const SPREADSHEET_ID = SpreadsheetApp.getActiveSpreadsheet().getId();
+
+function doPost(e) {
+  try {
+    const data = JSON.parse(e.postData.contents);
+    const action = data.action;
+
+    if (action === "sync_daily_usage") {
+      return handleSyncDailyUsage(data);
+    }
+    
+    if (action === "update_user_name") {
+      return handleUpdateUserName(data);
+    }
+
+    return ContentService.createTextOutput(JSON.stringify({ success: false, error: "Unknown action" }))
+      .setMimeType(ContentService.MimeType.JSON);
+
+  } catch (error) {
+    return ContentService.createTextOutput(JSON.stringify({ success: false, error: error.message }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
+}
+
+function doGet(e) {
+  try {
+    const action = e.parameter.action;
+    
+    if (action === "get_circle_data") {
+      const circleId = e.parameter.circleId;
+      return handleGetCircleData(circleId);
+    }
+
+    return ContentService.createTextOutput(JSON.stringify({ success: false, error: "Unknown action or missing parameters" }))
+      .setMimeType(ContentService.MimeType.JSON);
+      
+  } catch (error) {
+    return ContentService.createTextOutput(JSON.stringify({ success: false, error: error.message }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
+}
+
+function handleSyncDailyUsage(data) {
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  
+  // 1. Save Daily Total
+  const dailySheet = ss.getSheetByName("DailyUsage");
+  const timestamp = new Date().toISOString();
+  dailySheet.appendRow([data.userId, data.date, data.totalMinutes, timestamp]);
+
+  // 2. Save App Specific Usage
+  const appSheet = ss.getSheetByName("AppUsage");
+  if (data.apps && Array.isArray(data.apps)) {
+    data.apps.forEach(app => {
+      appSheet.appendRow([data.userId, data.date, app.name, app.category, app.durationMinutes]);
+    });
+  }
+
+  // Handle CORS
+  return ContentService.createTextOutput(JSON.stringify({ success: true, timestamp: timestamp }))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function handleGetCircleData(circleId) {
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  
+  // Fetch Users in Circle
+  const usersSheet = ss.getSheetByName("Users");
+  const usersData = usersSheet.getDataRange().getValues();
+  const users = [];
+  const headers = usersData[0];
+  
+  for (let i = 1; i < usersData.length; i++) {
+    if (usersData[i][3] === circleId) { // Column D is CircleId
+      users.push({
+        id: usersData[i][0],
+        name: usersData[i][1],
+        email: usersData[i][2]
+      });
+    }
+  }
+
+  // Fetch Daily Usage for these users (simplified for last 7 days)
+  const userIds = users.map(u => u.id);
+  const dailySheet = ss.getSheetByName("DailyUsage");
+  const dailyData = dailySheet.getDataRange().getValues();
+  
+  const usageRecords = [];
+  for (let i = 1; i < dailyData.length; i++) {
+    if (userIds.includes(dailyData[i][0])) {
+      usageRecords.push({
+        userId: dailyData[i][0],
+        date: dailyData[i][1],
+        totalMinutes: dailyData[i][2],
+        syncTimestamp: dailyData[i][3]
+      });
+    }
+  }
+
+  // Fetch App Usage
+  const appSheet = ss.getSheetByName("AppUsage");
+  let appUsageRecords = [];
+  if (appSheet) {
+    const appData = appSheet.getDataRange().getValues();
+    for (let i = 1; i < appData.length; i++) {
+      if (userIds.includes(appData[i][0])) {
+        appUsageRecords.push({
+          userId: appData[i][0],
+          date: appData[i][1],
+          name: appData[i][2],
+          category: appData[i][3],
+          durationMinutes: appData[i][4]
+        });
+      }
+    }
+  }
+
+  return ContentService.createTextOutput(JSON.stringify({ 
+    success: true, 
+    users: users, 
+    usage: usageRecords,
+    appUsage: appUsageRecords
+  })).setMimeType(ContentService.MimeType.JSON);
+}
+
+function handleUpdateUserName(data) {
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const usersSheet = ss.getSheetByName("Users");
+  const usersData = usersSheet.getDataRange().getValues();
+  
+  for (let i = 1; i < usersData.length; i++) {
+    if (usersData[i][0] === data.userId) { // Found user
+      usersSheet.getRange(i + 1, 2).setValue(data.newName); // Update Column B
+      return ContentService.createTextOutput(JSON.stringify({ success: true, newName: data.newName }))
+        .setMimeType(ContentService.MimeType.JSON);
+    }
+  }
+  
+  return ContentService.createTextOutput(JSON.stringify({ success: false, error: "User not found" }))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+```
+
+=========================================
+3. IMPLEMENTATION PLAN
+=========================================
+
+Phase 1: Database Setup
+1. Create the Google Sheet as specified in section 1.
+2. Deploy the Apps Script from section 2.
+3. Note down the deployed Web App URL.
+4. Add some seed data to the "Users" tab (e.g., UserId: "u1", Name: "David M.", CircleId: "circle_1").
+
+Phase 2: App Integration
+1. Add the Web App URL to the `.env` file as `VITE_GOOGLE_SHEETS_API_URL`.
+2. Create a generic API service in `src/lib/api.ts` to handle POST and GET requests to this URL.
+3. To properly handle CORS, ensure requests are sent using `fetch` with no-cors or rely on the Script's JSON output. (Note: standard Apps Script web apps return 302 redirects, so handling it on the client requires following redirects).
+
+Phase 3: The Nightly Sync
+1. In Android, the app would read UsageStatsManager locally. In this React prototype, we will simulate this read.
+2. When the user taps "Sync now" in Settings, or automatically at 11:55 PM, trigger the POST request to `sync_daily_usage`.
+3. Update the UI in the "Sync Status" screen to show the loading state, and upon successful 200 response, show "Upload complete".
+
+Phase 4: Populating Dashboards
+1. On app load, trigger the GET request to `get_circle_data` with the user's CircleId.
+2. Store the resulting `usage` data in a top-level React context or state.
+3. Replace `mockUsageData` and `userCircle` in `data.ts` with derived values from this fetched data.
+4. Calculate streaks and deltas programmatically on the frontend based on the historical days array.
